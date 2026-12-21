@@ -2,18 +2,117 @@
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        int age=20;
-        double price=9.99;
-        boolean isActire=true;
-        char gender='k';
-                float amount=4.89f;
-                int x=1;
-        System.out.print(age);
-        System.out.print(price);
-        System.out.print(isActire);
-        System.out.print(gender);
-        System.out.print(amount);
-        System.out.print(x);
 
+        //Dublikatları silmək-Arrays
+/*        int[] arr2 = {1,1,1,2,2,3,4,4,5};
+        int count=1;
+        for (int i=1; i<arr2.length; i++){
+            if (arr2[i]!=arr2[i-1]){
+                count++;
+            }
+        }
+        int[] newArr=new int[count];
+        newArr[0]=arr2[0];
+        int index=1;
+        for (int i=1; i<arr2.length; i++){
+            if (arr2[i]!=arr2[i-1]){
+                newArr[index]=arr2[i];
+                index++;
+            }
+        }
+        System.out.print("Unikal elementler ");
+        for (int i=0; i<newArr.length; i++) {
+            System.out.print(newArr[i] + " ");
+        }
     }
-}
+}*/
+
+
+    //Methods
+/*        System.out.println(add(5,3));
+    }
+    public static int add(int a,int b){
+        return a+b;
+    }
+}*/
+
+/*
+        System.out.println(isEven(6));
+    }
+    public static boolean isEven(int n){
+        return n%2==0;
+    }
+}*/
+
+/*
+                System.out.println(max(20, 32, 21));
+            }
+            public static int max(int a, int b, int c){
+                int boyuk=a;
+                if (b>boyuk){
+                    boyuk=b;
+                }
+                if (c>boyuk){
+                    boyuk=c;
+                }
+                return boyuk;
+            }
+        }*/
+
+
+        //String
+
+/*        String word="nigar";
+        System.out.println(word.toUpperCase());
+    }
+}*/
+/*
+        String word = "nigarqedirli";
+        char symbol='i';
+        int count=0;
+        for (int i=0; i<word.length(); i++){
+            if (word.charAt(i)==symbol){
+                count++;
+            }
+        }
+        System.out.println("Simvol sayi " + count);
+    }
+}*/
+
+/*
+        String word1="Nigar";
+        String word2="Qedirli";
+        String result=word1+ " " +word2;
+        System.out.println(result);
+    }
+}*/
+
+/*        String sentence="yaprak dokumu canli yayina baxiram";
+        String[] words=sentence.split(" ");
+        String longest=words[0];
+        for (int i=1; i<words.length; i++) {
+            if (words[i].length()>longest.length()){
+                longest=words[i];
+            }
+        }
+        System.out.println("En uzun soz- " + longest);
+    }
+}*/
+
+                String word="Gadirli";
+                boolean[] checked=new boolean[word.length()];
+                for (int i=0; i<word.length(); i++){
+                    if (checked[i]){
+                        continue;
+                    }
+                    int count=0;
+                    for (int j=0; j<word.length(); j++){
+                        if (word.charAt(i)==word.charAt(j)){
+                            count++;
+                            checked[j]=true;
+                        }
+                    }
+                    System.out.println(word.charAt(i)+" = " + count);
+                }
+            }
+        }

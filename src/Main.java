@@ -28,7 +28,7 @@ public class Main {
 }*/
 
 
-    //Methods
+        //Methods
 /*        System.out.println(add(5,3));
     }
     public static int add(int a,int b){
@@ -99,6 +99,7 @@ public class Main {
     }
 }*/
 
+/*
                 String word="Gadirli";
                 boolean[] checked=new boolean[word.length()];
                 for (int i=0; i<word.length(); i++){
@@ -115,4 +116,15 @@ public class Main {
                     System.out.println(word.charAt(i)+" = " + count);
                 }
             }
-        }
+        }*/
+        Announcement announcement = new Announcement("Ford", "Fusion", 2019, "ag", "Baki", 20800);
+
+        System.out.println("Marka: " + announcement.marka);
+        System.out.println("Model: " + announcement.model);
+        System.out.println("Il: " + announcement.il);
+        System.out.println("Reng: " + announcement.reng);
+        System.out.println("Seher: " + announcement.seher);
+        System.out.println("Qiymet: " + announcement.qiymet);
+        System.out.println( announcement);
+    }
+}

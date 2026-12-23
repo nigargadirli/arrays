@@ -117,7 +117,11 @@ public class Main {
                 }
             }
         }*/
-        Announcement announcement = new Announcement("Ford", "Fusion", 2019, "ag", "Baki", 20800);
+
+
+
+
+/*        Announcement announcement = new Announcement("Ford", "Fusion", 2019, "ag", "Baki", 20800);
 
         System.out.println("Marka: " + announcement.marka);
         System.out.println("Model: " + announcement.model);
@@ -126,5 +130,22 @@ public class Main {
         System.out.println("Seher: " + announcement.seher);
         System.out.println("Qiymet: " + announcement.qiymet);
         System.out.println( announcement);
+    }
+}*/
+
+        //Vehicle
+        Car car = new Car("Ford", "Fusion", "2024", 20800, "Baku", "14000 km",
+                "4", "Petrol", "Automatic");
+        Motorcycle motorcycle = new Motorcycle("Yamaha", "R", "2024", 14000, "Baku",
+                "5400 km", "1000 cc", true);
+        Truck truck = new Truck("Mercedes", "Actros", "2024", 123456, "Baku",
+                "40000 km", "10 tons", "6");
+        ElectricCar electricCar = new ElectricCar("Tesla", "Model S", "2024", 95000, "Baku",
+                "2500 km", "4", "Electric", "Automatic", "100 kWh",
+                "432 km");
+        Vehicle[] vehicles = {car, motorcycle, truck, electricCar};
+        for (int i=0; i< vehicles.length; i++) {
+            System.out.println(vehicles[i]);
+        }
     }
 }

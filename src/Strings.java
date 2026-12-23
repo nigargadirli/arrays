@@ -31,7 +31,8 @@ void main(){
         System.out.println(a[i]);
     }
 }*/
-void main() {
+/*
+void main(){
     int[]a={8,12,13,21,3,88,53};
     int count=0;
     for(int i=0; i<a.length; i++){
@@ -50,4 +51,13 @@ void main() {
     for(int i=0; i<b.length; i++){
         System.out.println(b[i]);
     }
-}
+}*/
+/*
+void main(){
+    int a=5;
+    int b=6;
+    int c=a;
+    a=b;
+    b=c;
+    System.out.println(a+" "+b);
+}*/

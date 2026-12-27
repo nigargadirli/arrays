@@ -134,7 +134,7 @@ public class Main {
 }*/
 
         //Vehicle
-        Car car = new Car("Ford", "Fusion", "2024", 20800, "Baku", "14000 km",
+/*        Car car = new Car("Ford", "Fusion", "2024", 20800, "Baku", "14000 km",
                 "4", "Petrol", "Automatic");
         Motorcycle motorcycle = new Motorcycle("Yamaha", "R", "2024", 14000, "Baku",
                 "5400 km", "1000 cc", true);
@@ -146,6 +146,39 @@ public class Main {
         Vehicle[] vehicles = {car, motorcycle, truck, electricCar};
         for (int i=0; i< vehicles.length; i++) {
             System.out.println(vehicles[i]);
-        }
+        }*/
+
+
+        //Polymorphism
+/*        Notification[] notifications = {new SMSNotification("0500000000", " Agzimizin tadi bozulmasin"),
+        new EmailNotification("nejlatekin@mail.com", " of of yeter")};
+        for(Notification n:notifications){
+            n.send();
+            System.out.println(" ");
+        }*/
+
+
+        //Abstract
+/*        Shape[] shapes = {
+                new Circle(5),
+                new Rectangle(4, 6),
+                new Circle(3),
+                new Rectangle(5, 8)
+        };
+        for (Shape s : shapes) {
+            s.showInfo();
+            System.out.println(" ");
+        }*/
+
+        //Encapsulation
+        BankAccount account=new BankAccount("Nigar Gadirli", "00000000");
+        account.showInfo();
+        System.out.println(" ");
+        account.deposit(1300);
+        account.deposit(400);
+        account.withdraw(100);
+
+        System.out.println(" ");
+        account.showInfo();
     }
 }
